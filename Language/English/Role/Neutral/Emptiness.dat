@@ -1,0 +1,18 @@
+# Assignable
+
+"role.emptiness.name" : "Emptiness"
+"role.emptiness.short" : "Emp"
+"role.emptiness.blurb" : "Forgotten data"
+"teams.emptiness" : "Emptiness"
+
+# Document
+
+"role.emptiness.doc" : "An Neutral Role can't win."
+
+# Stats
+
+# Options
+
+"options.role.emptiness.detail" : "An Neutral Role can't win."
+
+# Titles

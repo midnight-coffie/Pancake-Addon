@@ -1,0 +1,38 @@
+# Assignable
+
+"role.melt.name" : "メルト"
+"role.melt.short" : "メル"
+"role.melt.blurb" : "最後の無駄足掻き"
+
+# Document
+
+"role.melt.doc" : "暑さに弱いクルーメイトです。"
+
+# Game
+
+
+# UI
+
+"button.label.meltkill" : "溶かす"
+
+# Stats
+
+# Options
+
+"options.role.melt.detail" : "暑さに弱いクルーメイトです。"
+"options.role.melt.speedturn" : "早くなるターン"
+"options.role.melt.speed" : "早くなる速度"
+"options.role.melt.sightturn" : "視界が大きくなるターン"
+"options.role.melt.sight" : "視界の大きさ"
+"options.role.melt.killturn" : "溶かせるようになるターン"
+"options.role.melt.kill" : "溶かすクールダウン"
+"options.role.melt.deadturn" : "溶け切るターン"
+
+# Titles
+
+"role.melt.ability.title" : "固有能力:"火事場のバカ力""
+"role.melt.ability.main" : "最終的には死亡しますが、その前に能力を使えます"
+"role.melt.ability.fast" : "<title>速度強化</title>設定ターン目から、速度が速くなります。"
+"role.melt.ability.eyesight" : "<title>視界向上</title>設定ターン目から、視界が大きくなります。"
+"role.melt.ability.meltkill" : "<title>溶かす</title>設定ターン目から使えます。<br>使うことで近くのプレイヤーをキルします。"
+"role.melt.ability.melted" : "<title>逃れられぬ死</title>設定ターン目の会議のはじめに死亡します"

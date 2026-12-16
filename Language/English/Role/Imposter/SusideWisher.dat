@@ -1,0 +1,24 @@
+# Assignable
+
+"role.susidewisher.name" : "SusideWisher"
+"role.susidewisher.short" : "SW"
+"role.susidewisher.blurb" : "Using this life to win"
+
+# Document
+
+"role.susidewisher.doc" : "An Imposter who can commit suicide"
+
+# Game
+
+
+# UI
+
+"button.label.susidewisher" : "Suicide"
+
+# Stats
+
+# Options
+
+"options.role.susidewisher.detail" : "An Imposter who can commit suicide"
+"options.role.susidewisher.SuicideCooldown" : "Suiside Cooldown"
+# Titles

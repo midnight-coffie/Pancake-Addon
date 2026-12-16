@@ -1,0 +1,25 @@
+# Assignable
+
+"role.susidewisher.name" : "スーサイドウィッシャー"
+"role.susidewisher.short" : "スー"
+"role.susidewisher.blurb" : "勝利のためならこの命さえも"
+
+# Document
+
+"role.susidewisher.doc" : "自殺できるインポスターです。"
+
+# Game
+
+
+# UI
+
+"button.label.susidewisher" : "自殺"
+
+# Stats
+
+# Options
+
+"options.role.susidewisher.detail" : "自殺できるインポスターです。"
+"options.role.susidewisher.SuicideCooldown" : "自殺クールダウン"
+
+# Titles

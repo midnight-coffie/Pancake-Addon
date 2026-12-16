@@ -1,0 +1,31 @@
+# Assignable
+
+"role.ampoule.name" : "アンプル"
+"role.ampoule.short" : "アン"
+"role.ampoule.blurb" : "傷も積もれば致命傷と化す"
+
+# Document
+
+"role.ampoule.doc" : "設定回数割ることでキルができます"
+
+# Game
+
+
+# UI
+
+"button.label.crack" : "割る"
+
+# Stats
+
+# Options
+
+"options.role.ampoule.detail" : "設定回数割ることでキルができます"
+"options.role.ampoule.CrackCooldown" : "割るクールダウン"
+"options.role.ampoule.CrackKillOption" : "キルに必要な割る回数"
+
+# Titles
+
+"role.ampoule.ability.title" : "固有能力:"傷の蓄積""
+"role.ampoule.ability.main" : "設定回数割ることで特殊キルができます"
+"role.Ampoule.ability.crack" : "<title>割る</title>設定回数プレイヤーに対して使用することでキルができます<br>キルモーションが発生しません"
+"role.ampoule.tips" : "割るのクールダウンは通常よりも短くするのを推奨します。"

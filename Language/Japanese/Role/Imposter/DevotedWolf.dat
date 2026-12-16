@@ -1,0 +1,31 @@
+# Assignable
+
+"role.devotedwolf.name" : "一途な狼"
+"role.devotedwolf.short" : "一途"
+"role.devotedwolf.blurb" : "愛は呪いとの境界線"
+
+# Document
+
+"role.devotedwolf.doc" : "恋路に迷う狼です。"
+
+# Game
+
+
+# UI
+
+"button.label.devotedkill" : "キル"
+
+# Stats
+
+# Options
+
+"options.role.devotedwolf.detail" : "恋路に迷う狼です。"
+"options.role.devotedwolf.killcooldown" : "キルクールダウン"
+"options.role.devotedwolf.reduce" : "恨みで短くなるキルクール"
+
+# Titles
+
+"role.devotedwolf.ability.title" : "固有能力:"最狂の呪い""
+"role.devotedwolf.ability.main" : "恋路に迷う狼です。"
+"role.devotedwolf.ability.kill" : "<title>恋路</title>試合開始時にランダムに決められた相手の役職を知れます。<br>対象が死亡するとキルクールが短くなります。"
+"role.devotedwolf.tips" : "キルクールが短くなるのは全て2回目のキルからです。"

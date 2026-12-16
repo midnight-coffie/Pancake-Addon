@@ -1,0 +1,30 @@
+# Assignable
+
+"role.whiteshark.name" : "ホオジロザメ"
+"role.whiteshark.short" : "ホオ"
+"role.whiteshark.blurb" : "捕食者の生き様"
+
+# Document
+
+"role.whiteshark.doc" : "立ち止まっていると死にます"
+
+# Game
+
+
+# UI
+
+"button.label.dead" : "自殺"
+
+# Stats
+
+# Options
+
+"options.role.whiteshark.detail" : "立ち止まっていると死にます。"
+"options.role.whiteshark.killcooldown" : "キルクールダウン"
+"options.role.whiteshark.deadtime" : "立ち止まれる時間"
+
+# Titles
+"role.whiteshark.ability.title" : "固有能力:"海の捕食者""
+"role.whiteshark.ability.main" : "立ち止まっていると死にます。"
+"role.whiteshark.ability.run" : "<title>自殺</title>立ち止まっていると死亡します。"
+"role.whiteshark.tips" : "キルクールは通常よりも短くするのを推奨します。"

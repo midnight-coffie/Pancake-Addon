@@ -1,0 +1,31 @@
+# Assignable
+
+"role.ampoule.name" : "Ampoule"
+"role.ampoule.short" : "Amp"
+"role.ampoule.blurb" : "Haste makes waste"
+
+# Document
+
+"role.ampoule.doc" : "An Impostor who can perform a special kill by depleting a set number of charges."
+
+# Game
+
+
+# UI
+
+"button.label.crack" : "Crack"
+
+# Stats
+
+# Options
+
+"options.role.ampoule.detail" : "An Impostor who can perform a special kill by depleting a set number of charges."
+"options.role.ampoule.CrackCooldown" : "Crack Cooldown"
+"options.role.ampoule.CrackKillOption" : "Number of hits required for a kill"
+
+# Titles
+
+"role.ampoule.ability.title" : "Ability:"Accumulation of injuries""
+"role.ampoule.ability.main" : "An Impostor who can perform a special kill by depleting a set number of charges."
+"role.Ampoule.ability.crack" : "<title>Crack</title>You can secure a kill by using it on a player the specified number of times.<br>There are no killmotion."
+"role.ampoule.tips" : "It is recommended to make the cooldown for "Cracking" shorter than usual."
