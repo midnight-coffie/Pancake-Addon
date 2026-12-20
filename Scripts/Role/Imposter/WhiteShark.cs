@@ -117,14 +117,10 @@ public class WhiteShark : DefinedSingleAbilityRoleTemplate<WhiteShark.Ability>, 
                 hasOldPos = true;
                 return;
             }
-            if (Vector2.Distance(MyPlayer.Position, OldPos) > 0.01f)
+            if (Vector2.Distance(MyPlayer.Position, OldPos) > 0.01f || MyPlayer.IsDead)
             {
-                if (MyPlayer.IsAlive)
-                {
-                    DeadButton.InterruptEffect();
-                    DeadButton.StartEffect();
-                }
-                
+                DeadButton.InterruptEffect();
+                DeadButton.StartEffect();
             }
             OldPos = MyPlayer.Position;
         }
