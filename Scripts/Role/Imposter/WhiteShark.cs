@@ -1,4 +1,5 @@
-﻿using BepInEx.Unity.IL2CPP.Utils.Collections;
+﻿using AmongUs.GameOptions;
+using BepInEx.Unity.IL2CPP.Utils.Collections;
 using GameCore;
 using Nebula;
 using Nebula.Behavior;
@@ -6,6 +7,7 @@ using Nebula.Game;
 using Nebula.Modules;
 using Nebula.Modules.ScriptComponents;
 using Nebula.Utilities;
+using Rewired.UI.ControlMapper;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -106,7 +108,6 @@ public class WhiteShark : DefinedSingleAbilityRoleTemplate<WhiteShark.Ability>, 
         }
         private Vector2 OldPos = new Vector2(999f, 999f);
         private bool hasOldPos = false;
-
         [Local]
         void OnUpdate(UpdateEvent ev)
         {
@@ -118,8 +119,12 @@ public class WhiteShark : DefinedSingleAbilityRoleTemplate<WhiteShark.Ability>, 
             }
             if (Vector2.Distance(MyPlayer.Position, OldPos) > 0.01f)
             {
-                DeadButton.InterruptEffect();
-                DeadButton.StartEffect();
+                if (MyPlayer.IsAlive)
+                {
+                    DeadButton.InterruptEffect();
+                    DeadButton.StartEffect();
+                }
+                
             }
             OldPos = MyPlayer.Position;
         }
