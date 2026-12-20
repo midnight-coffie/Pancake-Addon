@@ -17,7 +17,7 @@
 
 # 各種関連URL
 Discordの公式サーバーの参加はこちらから👉 https://discord.gg/tq8WqDUQcJ
-<br>Wikiはこちらから👉　https://midnight-coffie.github.io/Pancake-Addon/index.html
+<br>Wikiはこちらから👉 https://midnight-coffie.github.io/PancakeAddonWiki/
 
 # Copyright
 This mod is not affiliated with Among Us or Innersloth LLC, and the content contained therein is not endorsed or otherwise sponsored by Innersloth LLC. Portions of the materials contained herein are property of Innersloth LLC. © Innersloth LLC.
