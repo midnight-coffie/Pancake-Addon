@@ -1,6 +1,4 @@
-﻿//この役職は私が作成した4つ目の役職であり、見るに堪えない書き方をしていたりするかもしれませんが、どうか多めに見てください。
-//作成者:みどこふ/Midnight_coffie
-using BepInEx.Unity.IL2CPP.Utils.Collections;
+﻿using BepInEx.Unity.IL2CPP.Utils.Collections;
 using GameCore;
 using Nebula;
 using Nebula.Behavior;
@@ -23,6 +21,7 @@ using Virial.Assignable;
 using Virial.Attributes;
 using Virial.Compat;
 using Virial.Configuration;
+using Virial.Events.Game;
 using Virial.Events.Game.Meeting;
 using Virial.Events.Player;
 using Virial.Game;
@@ -32,7 +31,7 @@ using Color = Virial.Color;
 using Image = Virial.Media.Image;
 using Vector2 = Virial.Compat.Vector2;
 using Vector3 = Virial.Compat.Vector3;
-
+    
 
 public class Melt : DefinedSingleAbilityRoleTemplate<Melt.Ability>, DefinedRole, IAssignableDocument
 {
@@ -74,27 +73,18 @@ public class Melt : DefinedSingleAbilityRoleTemplate<Melt.Ability>, DefinedRole,
     {
         static Image buttonImage = NebulaAPI.AddonAsset.GetResource("MeltKillButton.png")!.AsImage(115f);
 
-        //役職
         int[] IPlayerAbility.AbilityArguments => [IsUsurped ? 1 : 0];
         //変数の追加
         private int MeltCount = 0;
         void onMeetingStart(MeetingStartEvent ev)
         {
             MeltCount += 1;
-            if (MeltCount >= MeltSightTurnOption)
-            {
-                MyPlayer.GainAttribute(PlayerAttributes.Eyesight, float.PositiveInfinity, MeltSightOption, false, 0);
-            }
-            if (MeltCount >= MeltSpeedTurnOption)
-            {
-                MyPlayer.GainSpeedAttribute(MeltSpeedOption, float.PositiveInfinity, false, 100);
-            }
             if (MeltCount >= MeltDeadTurnOption)
             {
                 MyPlayer.Suicide(Nebula.Player.PlayerState.Suicide, Nebula.Game.Statistics.EventDetail.Kill, KillParameter.NormalKill);
             }
         }
-        
+
         public Ability(Player player, bool isUsurped) : base(player, isUsurped)
         {
             if (AmOwner)
@@ -108,6 +98,19 @@ public class Melt : DefinedSingleAbilityRoleTemplate<Melt.Ability>, DefinedRole,
                     meltkillButton.StartCoolDown();
                 };
             }
+        }
+        [Local]
+        void OnUpdate(UpdateEvent ev)
+        {
+            if (MeltCount >= MeltSightTurnOption)
+            {
+                MyPlayer.GainAttribute(PlayerAttributes.Eyesight, 0.1f, MeltSightOption, false, 0);
+            }
+            if (MeltCount >= MeltSpeedTurnOption)
+            {
+                MyPlayer.GainSpeedAttribute(MeltSpeedOption, 0.1f, false, 100);
+            }
+            
         }
     }
 }
