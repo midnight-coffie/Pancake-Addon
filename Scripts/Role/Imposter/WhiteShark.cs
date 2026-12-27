@@ -34,7 +34,7 @@ using Vector3 = Virial.Compat.Vector3;
 
 public class WhiteShark : DefinedSingleAbilityRoleTemplate<WhiteShark.Ability>, DefinedRole, HasCitation, IAssignableDocument
 {
-    private WhiteShark() : base("whiteshark", Virial.Color.ImpostorColor, RoleCategory.ImpostorRole, NebulaTeams.ImpostorTeam, [KillCooldown])
+    private WhiteShark() : base("whiteshark", Virial.Color.ImpostorColor, RoleCategory.ImpostorRole, NebulaTeams.ImpostorTeam, [KillCooldown, DeadTime])
     {
         base.ConfigurationHolder!.Illustration = NebulaAPI.AddonAsset.GetResource("RoleImage/WhiteShark.png")!.AsImage(115f);
     }
@@ -62,6 +62,7 @@ public class WhiteShark : DefinedSingleAbilityRoleTemplate<WhiteShark.Ability>, 
         int[] IPlayerAbility.AbilityArguments => [IsUsurped ? 1 : 0];
         private ModAbilityButton? DeadButton;
         private bool any = false;
+        private bool InVent = false;
         bool IPlayerAbility.HideKillButton => !(equipButton?.IsBroken ?? false);
         ModAbilityButton equipButton = null!;
         public Ability(Player player, bool isUsurped) : base(player, isUsurped)
@@ -108,6 +109,23 @@ public class WhiteShark : DefinedSingleAbilityRoleTemplate<WhiteShark.Ability>, 
         }
         private Vector2 OldPos = new Vector2(999f, 999f);
         private bool hasOldPos = false;
+        [OnlyMyPlayer]
+        void PlayerVentEnter(PlayerVentEnterEvent ev)
+        {
+            InVent = true;
+        }
+
+        [OnlyMyPlayer]
+        void PlayerVentExit(PlayerVentExitEvent ev)
+        {
+            InVent = false;
+        }
+
+        [OnlyMyPlayer]
+        void OnMeetingEnd(MeetingEndEvent ev)
+        {
+            InVent = false;
+        }
         [Local]
         void OnUpdate(UpdateEvent ev)
         {
@@ -117,7 +135,7 @@ public class WhiteShark : DefinedSingleAbilityRoleTemplate<WhiteShark.Ability>, 
                 hasOldPos = true;
                 return;
             }
-            if (Vector2.Distance(MyPlayer.Position, OldPos) > 0.01f || MyPlayer.IsDead)
+            if (Vector2.Distance(MyPlayer.Position, OldPos) > 0.01f || MyPlayer.IsDead || InVent)
             {
                 DeadButton.InterruptEffect();
                 DeadButton.StartEffect();
