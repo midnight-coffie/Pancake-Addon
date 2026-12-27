@@ -1,0 +1,38 @@
+# Assignable
+
+"role.melt.name" : "Melt"
+"role.melt.short" : "Mel"
+"role.melt.blurb" : "A final, futile struggle"
+
+# Document
+
+"role.melt.doc" : "I’m a crewmate who doesn’t handle the heat well."
+
+# Game
+
+
+# UI
+
+"button.label.meltkill" : "Melt"
+
+# Stats
+
+# Options
+
+"options.role.melt.detail" : "I’m a crewmate who doesn’t handle the heat well."
+"options.role.melt.speedturn" : "Turn when speed increases"
+"options.role.melt.speed" : "Speed ​​increase amount"
+"options.role.melt.sightturn" : "Turn when vision range increases"
+"options.role.melt.sight" : "Vision range size"
+"options.role.melt.killturn" : "Turn when the 'melt' ability becomes available"
+"options.role.melt.kill" : "'Melt' cooldown"
+"options.role.melt.deadturn" : "Turn when the target is fully melted"
+
+# Titles
+
+"role.melt.ability.title" : "Ability:"Superhuman strength in an emergency""
+"role.melt.ability.main" : "You will ultimately die, but you can use your ability before that happens."
+"role.melt.ability.fast" : "<title>Speed ​​Boost</title>Starting from the specified turn, speed increases."
+"role.melt.ability.eyesight" : "<title>Improved Visibility</title> Your field of view increases starting from the specified turn."
+"role.melt.ability.meltkill" : "<title>Melt</title>Can be used starting from the designated turn.<br>Using it will kill a nearby player."
+"role.melt.ability.melted" : "<title>Inescapable Death</title> You die at the beginning of the meeting on the designated turn."

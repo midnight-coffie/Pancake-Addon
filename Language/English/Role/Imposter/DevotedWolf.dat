@@ -1,0 +1,31 @@
+# Assignable
+
+"role.devotedwolf.name" : "DevotedWolf"
+"role.devotedwolf.short" : "Dev"
+"role.devotedwolf.blurb" : "The Crazist Love"
+
+# Document
+
+"role.devotedwolf.doc" : "I am a wolf lost on the path of love."
+
+# Game
+
+
+# UI
+
+"button.label.devotedkill" : "Kill"
+
+# Stats
+
+# Options
+
+"options.role.devotedwolf.detail" : "I am a wolf lost on the path of love."
+"options.role.devotedwolf.killcooldown" : "Kill Cooldown"
+"options.role.devotedwolf.reduce" : "Cooldowns shortened by resentment"
+
+# Titles
+
+"role.devotedwolf.ability.title" : "Ability:"The Crazist Love""
+"role.devotedwolf.ability.main" : "I am a wolf lost on the path of love."
+"role.devotedwolf.ability.kill" : "<title>Love</title>You can learn the role of an opponent, which is determined randomly at the start of the match.<br>If the target dies, your kill cooldown is reduced."
+"role.devotedwolf.tips" : "The reduction in kill cooldown applies starting from the second kill onwards."

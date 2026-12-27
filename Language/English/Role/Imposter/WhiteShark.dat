@@ -1,0 +1,30 @@
+# Assignable
+
+"role.whiteshark.name" : "WhiteShark"
+"role.whiteshark.short" : "Whi"
+"role.whiteshark.blurb" : "A predator lurking in the sea"
+
+# Document
+
+"role.whiteshark.doc" : "If you stand still, you will die."
+
+# Game
+
+
+# UI
+
+"button.label.dead" : "Suicide"
+
+# Stats
+
+# Options
+
+"options.role.whiteshark.detail" : "If you stand still, you will die."
+"options.role.whiteshark.killcooldown" : "Kill Cooldown"
+"options.role.whiteshark.deadtime" : "Time to pause"
+
+# Titles
+"role.whiteshark.ability.title" : "Ability:"Ocean Predator""
+"role.whiteshark.ability.main" : "If you stand still, you will die."
+"role.whiteshark.ability.run" : "<title>Suicide</title>If you stand still, you will die."
+"role.whiteshark.tips" : "It is recommended to make the cooldown shorter than usual."
